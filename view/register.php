@@ -14,7 +14,7 @@
       <h2>Join SIP Tracker</h2>
       <p>Create your account and start planning your financial goals.</p>
       <ul>
-        <li>Track multiple SIPs</li>
+        <li>Track multiple SIPs </li>
         <li>Get growth reports</li>
         <li>Plan better for your future</li>
       </ul>
