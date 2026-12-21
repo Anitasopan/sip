@@ -77,7 +77,7 @@
           </div>
           <div class="sip">
             <div class="fund-ico">☀️</div>
-            <div><strong>DSP Equity Fund</strong><small>₹ 2,000 / month</small></div>
+            <div><strong>DSP Equity Fund </strong><small>₹ 2,000 / month</small></div>
             <span class="badge">Active</span>
           </div>
         </div>
