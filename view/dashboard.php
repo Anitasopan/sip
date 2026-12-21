@@ -12,7 +12,7 @@
       <div class="logo"><span>🌱</span> SIP Tracker</div>
       <nav>
         <a href="#" class="active">🏠 Dashboard</a>
-        <a href="#">➕ Add SIP</a>
+        <a href="#">➕ Add SIP </a>
         <a href="#">📋 My SIPs</a>
         <a href="#">📊 Reports</a>
         <a href="#">🧮 SIP Calculator</a>
