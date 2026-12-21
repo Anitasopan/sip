@@ -31,7 +31,7 @@
             <div class="input">👤 <input id="name" type="text" placeholder="Enter your full name" required></div>
           </div>
           <div class="field">
-            <label for="email">Email address</label>
+            <label for="email">Email address put</label>
             <div class="input">✉️ <input id="email" type="email" placeholder="Enter your email" required></div>
           </div>
           <div class="field">
